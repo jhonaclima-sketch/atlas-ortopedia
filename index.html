@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>ATLAS Ortopedia — Mova-se sem limites</title>
+<meta name="description" content="Clínica ortopédica em Ponta Grossa: coluna, joelho, ombro, cirurgia robótica e reabilitação. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topo">
+  <div class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="ATLAS Ortopedia — início">
+      <span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M8 6h8M7 10h10M8 14h8M9 18h6"/></svg></span>
+      <span>ATLAS<small>ORTOPEDIA</small></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#especialistas">Especialistas</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#jornada">Jornada</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#agendar">Agendar consulta</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-tag"><i></i> Clínica ortopédica · Ponta Grossa, PR</span>
+      <div class="atlas" aria-hidden="true">ATLAS</div>
+      <h1>Mova-se sem limites. <span class="grad">Viva sem dor.</span></h1>
+      <p>Cada articulação. Cada osso. Cada passo. Diagnóstico por imagem de alta precisão, cirurgia robótica e reabilitação completa — da primeira consulta ao movimento completo.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#agendar">Agendar consulta
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#especialistas">Conhecer os especialistas</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b><span data-count="18">0</span><em>+</em></b><span>anos de experiência</span></div>
+        <div class="stat"><b><span data-count="42">0</span><em> mil</em></b><span>pacientes atendidos</span></div>
+        <div class="stat"><b><span data-count="98">0</span><em>%</em></b><span>de satisfação</span></div>
+        <div class="stat"><b>4,9<em>★</em></b><span>avaliação média</span></div>
+      </div>
+    </div>
+    <figure class="scan-card" id="scanCard" style="margin:0">
+      <img src="coluna.jpg" alt="Coluna vertebral holográfica em azul e violeta projetada ao lado do corpo humano">
+      <div class="scan-line" aria-hidden="true"></div>
+      <figcaption class="scan-info">
+        <div><b>Mapeamento 3D da coluna</b><span>Imagem em tempo real, vértebra por vértebra</span></div>
+        <div class="mono">SCAN<br>ATIVO</div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Cada <b>articulação</b></span><span>·</span><span>Cada <b>osso</b></span><span>·</span><span>Cada <b>passo</b></span><span>·</span>
+    <span>Coluna</span><span>·</span><span>Joelho</span><span>·</span><span>Ombro</span><span>·</span><span>Quadril</span><span>·</span><span>Esporte</span><span>·</span>
+  </div>
+</div>
+
+<!-- ESPECIALISTAS -->
+<section id="especialistas">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">01 · Especialistas</p>
+      <h2>Conheça os especialistas.<br><span class="grad">Escolha o seu.</span></h2>
+      <p class="lead" style="margin-top:18px">Toque em um perfil para ver a especialidade, a experiência e os tratamentos de cada médico — e agende direto com quem vai cuidar de você.</p>
+    </div>
+    <div class="spec-layout">
+      <div class="spec-list" id="specList" role="tablist" aria-label="Especialistas"></div>
+      <article class="spec-detail" id="specDetail" aria-live="polite"></article>
+    </div>
+  </div>
+</section>
+
+<!-- TRATAMENTOS -->
+<section id="tratamentos">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">02 · Tratamentos</p>
+      <h2>Tratamentos com<br><span class="grad">preço claro.</span></h2>
+      <p class="lead" style="margin-top:18px">Filtre pela região do corpo, toque em “Detalhes” para ver duração e o que está incluído, e agende em seguida.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar tratamentos"></div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<!-- TECNOLOGIA -->
+<section id="tecnologia">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">03 · Tecnologia</p>
+      <h2>Precisão que se vê.<br><span class="grad">Resultado que se sente.</span></h2>
+    </div>
+    <div class="tech-layout">
+      <div class="tech-tabs" id="techTabs"></div>
+      <figure class="tech-img" style="margin:0">
+        <img id="techImg" src="ressonancia.jpg" alt="Paciente entrando em aparelho de ressonância magnética">
+        <figcaption><b id="techCapTitle"></b><span id="techCapText"></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- JORNADA -->
+<section id="jornada">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">04 · Jornada do paciente</p>
+      <h2>Da primeira consulta<br><span class="grad">ao movimento completo.</span></h2>
+      <p class="lead" style="margin-top:18px">Toque em cada etapa para ver o caminho inteiro até voltar a andar, correr e viver sem dor.</p>
+    </div>
+    <div class="journey-bar" aria-hidden="true"><div class="journey-fill" id="journeyFill"></div></div>
+    <div class="steps" id="steps"></div>
+    <div class="journey-panel">
+      <img id="journeyImg" src="clinica.jpg" alt="">
+      <div class="journey-text">
+        <p class="eyebrow" id="journeyStep" style="margin-bottom:12px"></p>
+        <h3 id="journeyTitle"></h3>
+        <p id="journeyText"></p>
+        <ul id="journeyList"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <p class="eyebrow" style="justify-content:center">05 · Depoimentos</p>
+      <h2>Quem voltou a se mover,<br><span class="grad">conta melhor.</span></h2>
+    </div>
+    <div class="testi">
+      <div class="stars" aria-label="Avaliação cinco estrelas">★★★★★</div>
+      <blockquote id="testiQuote"></blockquote>
+      <p class="testi-who" id="testiWho"></p>
+      <div class="testi-nav">
+        <button class="round-btn" id="testiPrev" aria-label="Depoimento anterior">←</button>
+        <div class="dots" id="testiDots"></div>
+        <button class="round-btn" id="testiNext" aria-label="Próximo depoimento">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section id="agendar">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">06 · Agendamento</p>
+      <h2>Agende sua consulta<br><span class="grad">pelo WhatsApp.</span></h2>
+      <p class="lead" style="margin-top:18px">Preencha, escolha o horário e confirme: a mensagem chega pronta no WhatsApp da clínica.</p>
+    </div>
+    <div class="book-layout">
+      <div class="book-side">
+        <img src="fisioterapia.jpg" alt="Paciente em reabilitação caminhando entre barras paralelas com apoio do fisioterapeuta">
+        <div class="summary">
+          <h3>Resumo do agendamento</h3>
+          <dl>
+            <div><dt>Especialista</dt><dd id="sumSpec">A escolher</dd></div>
+            <div><dt>Tratamento</dt><dd id="sumTreat">A escolher</dd></div>
+            <div><dt>Data</dt><dd id="sumDate">—</dd></div>
+            <div><dt>Horário</dt><dd id="sumTime">—</dd></div>
+            <div><dt>Valor</dt><dd id="sumPrice">—</dd></div>
+          </dl>
+        </div>
+      </div>
+      <form class="book" id="bookForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fNome">Seu nome</label>
+            <input id="fNome" type="text" placeholder="Ex.: Maria Silva" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="fTel">Seu WhatsApp</label>
+            <input id="fTel" type="tel" placeholder="(42) 99999-9999" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="fSpec">Especialista</label>
+            <select id="fSpec"></select>
+          </div>
+          <div class="field">
+            <label for="fTreat">Tratamento</label>
+            <select id="fTreat"></select>
+          </div>
+          <div class="field">
+            <label for="fDate">Data preferida</label>
+            <input id="fDate" type="date">
+          </div>
+          <div class="field">
+            <label>Horário</label>
+            <div class="times" id="times" role="group" aria-label="Horários disponíveis"></div>
+          </div>
+          <div class="field full">
+            <label for="fMsg">Onde dói? (opcional)</label>
+            <textarea id="fMsg" placeholder="Ex.: dor no joelho direito ao subir escadas, há 3 meses."></textarea>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="width:100%;margin-top:22px">
+          Confirmar pelo WhatsApp
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="form-note">Sem cadastro e sem espera: você confirma o horário direto com a recepção.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas" style="padding-top:0">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center">
+      <p class="eyebrow" style="justify-content:center">07 · Dúvidas frequentes</p>
+      <h2>Perguntas de quem<br><span class="grad">chega com dor.</span></h2>
+    </div>
+    <div class="faq">
+      <details><summary>Preciso de encaminhamento para agendar?</summary><p>Não. Você agenda direto pelo WhatsApp, escolhe o especialista e traz os exames que já tiver — se não tiver nenhum, a gente pede os necessários na primeira consulta.</p></details>
+      <details><summary>A clínica atende convênios?</summary><p>Atendemos os principais convênios da região e também particular, com preço fechado informado antes de qualquer procedimento. Confirme o seu convênio com a recepção pelo WhatsApp.</p></details>
+      <details><summary>Quando a cirurgia é realmente necessária?</summary><p>Só quando o tratamento conservador — fisioterapia, medicação e procedimentos guiados por imagem — não resolve. Na ATLAS, cirurgia é a última etapa, nunca a primeira.</p></details>
+      <details><summary>Quanto tempo dura a recuperação?</summary><p>Depende do caso: procedimentos minimamente invasivos costumam liberar o retorno às atividades em poucos dias; cirurgias maiores seguem um plano de reabilitação acompanhado semana a semana.</p></details>
+      <details><summary>Vocês fazem a fisioterapia na própria clínica?</summary><p>Sim. O centro de reabilitação fica no mesmo prédio, e o fisioterapeuta acompanha o mesmo plano do médico — sem você precisar repetir sua história em outro lugar.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">08 · Contato</p>
+      <h2>Estamos em<br><span class="grad">Ponta Grossa.</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Endereço</h3>
+        <p>Av. Vicente Machado, 1000 — Centro<br>Ponta Grossa · PR</p>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Vicente+Machado,+1000+-+Centro,+Ponta+Grossa+-+PR" target="_blank" rel="noopener">Abrir no Google Maps →</a>
+      </div>
+      <div class="contact-card">
+        <h3>Horários</h3>
+        <p>Segunda a sexta · 8h às 20h<br>Sábado · 8h às 13h</p>
+        <p>Urgências ortopédicas pelo WhatsApp.</p>
+      </div>
+      <div class="contact-card">
+        <h3>Fale com a gente</h3>
+        <p>WhatsApp · (42) 99999-9999<br>contato@atlasortopedia.com.br</p>
+        <a class="link" href="#agendar">Agendar consulta →</a>
+      </div>
+    </div>
+    <div class="final reveal">
+      <img src="corrida.jpg" alt="Atleta correndo em pista escura, em movimento">
+      <div class="final-text">
+        <p class="eyebrow">O próximo passo é seu</p>
+        <h2>Mova-se sem limites.<br><span class="grad">Viva sem dor.</span></h2>
+        <a class="btn btn-primary" href="#agendar">Agendar minha consulta</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#inicio" style="margin-bottom:10px">
+        <span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M8 6h8M7 10h10M8 14h8M9 18h6"/></svg></span>
+        <span>ATLAS<small>ORTOPEDIA</small></span>
+      </a>
+      <p style="margin:0">Cada articulação. Cada osso. Cada passo.<br>Ponta Grossa · PR — site demonstrativo para portfólio.</p>
+    </div>
+    <nav aria-label="Rodapé">
+      <a href="#especialistas">Especialistas</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#agendar">Agendar</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="whats" href="https://wa.me/5542999999999?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20ATLAS%20Ortopedia." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.03a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.07.8.82-2.99-.19-.31a8.08 8.08 0 0 1-1.24-4.31c0-4.47 3.64-8.1 8.11-8.1 4.47 0 8.1 3.63 8.1 8.1 0 4.48-3.63 8.12-8.1 8.12zm4.45-6.07c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.25-.63.79-.77.95-.14.16-.29.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.44-1.35-1.69-.14-.24-.01-.37.11-.5.11-.11.24-.29.37-.43.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.33-.75-1.82-.2-.48-.4-.42-.55-.43h-.47c-.16 0-.43.06-.65.31-.22.24-.86.84-.86 2.05 0 1.21.88 2.4 1 2.56.13.16 1.74 2.65 4.21 3.72.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.6 1.66-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg>
+</a>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <img id="modalImg" src="coluna.jpg" alt="">
+      <button class="close-x" id="modalClose" aria-label="Fechar detalhes">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="eyebrow" id="modalCat" style="margin-bottom:10px"></p>
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+      <div class="modal-meta">
+        <div><b id="modalPrice"></b><span>valor</span></div>
+        <div><b id="modalTime"></b><span>duração</span></div>
+        <div><b id="modalSpec"></b><span>especialista</span></div>
+      </div>
+      <p id="modalIncludes" style="margin-top:0"></p>
+      <button class="btn btn-primary" id="modalBook" style="width:100%">Agendar este tratamento</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
